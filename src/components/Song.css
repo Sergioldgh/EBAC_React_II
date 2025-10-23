@@ -1,0 +1,26 @@
+.song {
+    background-color: #fff;
+    border: 1 px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    width: 260px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.song:hover {
+    transform: translate(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.song h3 {
+
+    margin: 0;
+    color: #1db954;
+}
+
+.song p {
+    margin: 5px 0;
+    color: #333;
+}
