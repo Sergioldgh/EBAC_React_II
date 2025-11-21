@@ -1,15 +1,39 @@
-.App {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  text-align: center;
-  background-color: #f7f7f7;
-  min-height: 100vh;
+.app-root {
   padding: 20px;
 }
 
-.songg-list {
-  margin-top: 30px;
+.main-container {
   display: flex;
-  justify-content: center;
-  gap: 25px;
+  gap: 24px;
+  margin-top: 20px;
+  align-items: flex-start;
   flex-wrap: wrap;
+}
+
+/* columnas */
+.left-column,
+.right-column {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* ajustar ancho en pantallas grandes y pequeñas */
+.left-column {
+  flex: 1 1 480px;
+  min-width: 300px;
+}
+
+.right-column {
+  width: 360px;
+  min-width: 280px;
+}
+
+/* títulos */
+.left-column h2,
+.right-column h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #222;
 }

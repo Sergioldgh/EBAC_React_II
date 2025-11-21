@@ -1,0 +1,51 @@
+.song-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e6e6;
+  margin-bottom: 12px;
+  background: #fff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.song-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.06);
+}
+
+.song-info {
+  text-align: left;
+}
+
+.song-title {
+  margin: 0 0 6px 0;
+  color: #1db954;
+  font-size: 1rem;
+}
+
+.song-meta {
+  margin: 2px 0;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.song-actions {
+  margin-left: 16px;
+}
+
+/* botón */
+.btn-add {
+  background: #0066ff;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.btn-add:disabled {
+  background: #bdbdbd;
+  cursor: default;
+}
